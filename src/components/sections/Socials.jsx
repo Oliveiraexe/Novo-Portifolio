@@ -1,4 +1,4 @@
-
+import CardSocial from "../ui/CardSocial"
 
 function Socials() {
 
@@ -6,7 +6,7 @@ function Socials() {
     return(
         <div className="container__sociais">
 
-            <h1>Socias</h1>
+            <CardSocial />
 
         </div>
     )

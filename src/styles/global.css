@@ -215,6 +215,63 @@ main {
     font-size: clamp(0.3rem, 1vw, 1.2rem);
 }
 
+/* AboutMe */
+
+.container_about_me{
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    height: 40vh;
+}
+
+.container_about_me__left{
+    width: 50%;
+}
+
+.container_about_me__title{
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-bottom: 5vh;
+}
+
+.container_about_me__title__text1{
+    font-size: clamp(1.5em, 2vw, 2.2rem);
+}
+
+.container_about_me__title__text2{
+    font-size: clamp(1.2em, 1.4vw, 1.8rem);
+    font-weight: bold;
+}
+
+.container_about_me__text{
+   font-size: clamp(1rem, 0.90vw, 1.4rem); 
+}
+
+.container_about_me__right{
+    width: 25%;
+    height: auto;
+}
+
+.container_about_me__right img{
+    width: 100%;
+    border-radius: 15px;
+}
+
+/* Social */
+
+.container__sociais{
+
+}
+
+.container__sociais__card{
+
+}
+
+.container__sociais__card__container{
+    
+}
+
 /* FOOTER */
 
 footer {

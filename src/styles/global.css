@@ -1,0 +1,263 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+body {
+    height: 100%;
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* HEADER */
+
+header {
+    display: flex;
+    padding-top: 0.5rem;
+    padding-bottom: 1.5rem;
+    justify-content:space-between;
+    height: 20%;
+    align-items: center;
+    font-size: clamp(0.3rem, 1vw, 1.2rem);
+    padding: 1rem 1rem 0rem 1rem;
+}
+
+.Header_img{
+    width: 25%;
+}
+
+.header_nav{
+    width: 25%;
+    justify-content: center;
+
+}
+
+.header_ul{
+    list-style: none;
+    display: flex;
+    gap: 0.5rem;
+    width: 100%;
+    justify-content: center;
+}
+
+.header_li{
+
+}
+
+/* MAIN */
+
+main {
+    display: flex;
+    flex-direction: column;
+    height: 80%;
+    padding: 1rem 1rem 0rem 1rem;
+}
+
+.main_banner {
+    position: relative;
+    width: 100%;
+    margin: 0 auto;
+    margin-bottom: 5%
+    
+}
+
+.main_banner__img {
+    width: 100%;
+    height: 40vh;
+    object-fit: cover;
+    border-radius: 12px;
+    display: block;
+}
+
+.main_banner__avatar {
+    position: absolute;
+    bottom: -40px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid white;
+}
+
+.main_infos{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 5%;
+    font-size: clamp(0.4rem, 1vw, 1.2rem);
+}
+
+.main_infos__name{
+    font-weight: bold;
+    font-size: clamp(1rem, 1.8vw, 2rem);
+}
+
+.main_infos__more{
+    display: flex;
+    gap: 3rem;
+    list-style: none;
+}
+
+.main_infos__more__item{
+    text-align: center;
+}
+
+/* TABSELECT */
+
+.tabselect{
+    display:flex;
+    justify-content: center;
+    gap: 5rem
+}
+
+.tabselect__options {
+    cursor: pointer;
+}
+
+.tabselect__options.selected {
+    font-weight: bold;
+}
+
+/* configs */
+
+.main_cards__dinamic_content{
+    width: 90%;
+    padding-top: 5vh;
+    margin-top: 1vh;
+    border-top: 1px solid black;
+    justify-self: center;
+}
+
+.main_cards__see_more{
+    display:flex;
+    justify-content: center;
+    margin-top: 8rem;
+    border-style: none;
+    background-color: black;
+    color: white;
+    padding: 1.25rem 2.5rem;
+    border-radius: 12px;
+    font-size: clamp(0.4rem, 1vw, 1.2vw)
+}
+
+/* CARD */
+
+.main_cards{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    align-items: center;
+    
+}
+
+.card__projects_container{
+    width: 100%;  
+    display: flex;
+    gap: 2rem;
+    flex-direction: column;
+}
+
+
+.card{
+    width: 100%;
+    display: flex;
+    gap: 3rem;
+    background-color: beige;
+    justify-self: center;
+    padding: 1rem;
+    border-radius: 12px;
+    height: 25vh;
+}
+
+.card__img_container{
+    width: 20%;
+    height: auto;
+}
+
+.card__img_container img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.card__content{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card__img_content__div{
+    display: flex;
+    flex-direction: column;
+    margin-top: 1rem;
+    
+}
+
+.card__title{
+    font-weight: bold;
+    font-size: clamp(0.6rem, 1.3vw, 1.5rem);
+}
+
+.card__desc{
+    font-size: clamp(0.3rem, 1vw, 1.2rem);
+}
+
+.card__last_upd{
+    margin-bottom: 1rem;
+    font-size: clamp(0.3rem, 1vw, 1.2rem);
+}
+
+/* FOOTER */
+
+footer {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    color: white;
+    background-color: black;
+    margin-top: 3rem;
+    height: 20vh;
+}
+
+.footer__left{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    width: 25%;
+}
+
+.footer__left__title{
+    font-weight: bold;
+    font-size: clamp(0.4rem, 1vw, 1.2rem);
+}
+
+.footer__left__desc{
+    font-size: clamp(0.9rem, 1.8vw, 2rem);
+}
+
+.footer__right{
+    display: flex;
+    justify-content: space-between;
+    width: 25%;
+
+}
+
+.footer__right__text1{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.footer__right__text2{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
